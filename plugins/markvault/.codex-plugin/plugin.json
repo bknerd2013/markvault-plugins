@@ -27,7 +27,7 @@
       "Connect my MarkVault archive folder.",
       "Count my saved bookmarks."
     ],
-    "longDescription": "MarkVault keeps your X bookmarks in a local archive. This plugin lets the model search that archive, count bookmarks by theme or period, open a saved post, and write charts back to MarkVault's Overview page. Nothing leaves your computer; a 14-day trial or paid licence includes MCP access.",
+    "longDescription": "MarkVault keeps your X bookmarks in a local archive. This plugin lets the model search that archive, count bookmarks by theme or period, open a saved post, and write charts back to MarkVault's Overview page. Your archive stays on your computer; when you ask, the relevant bookmarks go to the AI service you use; a 14-day trial or paid licence includes MCP access.",
     "logo": "./assets/logo.png",
     "composerIcon": "./assets/icon.png",
     "brandColor": "#0F6B5C",

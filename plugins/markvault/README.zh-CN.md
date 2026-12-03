@@ -17,7 +17,7 @@
 
 ![拾页连接 AI 工具卡片](https://markvault.app/img/guide/step1-card-gui-localized-zh.webp)
 
-Claude 的本地插件需要 Node.js 22 或更高版本；Codex 自带 Node 运行环境。归档保留在本机，只有你提出要求时才会写入概览图表。自动更新的授权会在下次调用时生效。
+Claude 的本地插件需要 Node.js 22 或更高版本；Codex 自带 Node 运行环境。归档保留在本机。插件会在 `~/.markvault/cache/` 另存一份搜索用的副本，含帖子正文、作者和链接；卸载不会删掉它，不想留就手动删除这个文件夹。只有你提出要求时才会写入概览图表。自动更新的授权会在下次调用时生效。
 
 ## 在概览页生成图表
 
