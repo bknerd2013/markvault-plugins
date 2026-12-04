@@ -6,6 +6,8 @@ English | [简体中文](README.zh-CN.md)
 2. Click **Copy repository URL** in the card, add the marketplace in your desktop app using the path below, then install `markvault`.
 3. Start a new conversation and say: **“Please connect my MarkVault library and count my saved bookmarks.”** It finds your archive automatically; if several are found, choose one.
 
+A paid access file has up to 14 days from issuance before the seven-day grace period. An earlier licence or file expiry starts that grace period sooner. Open the browser with MarkVault while online to refresh access for an eligible licence.
+
 Repository URL: `https://github.com/bknerd2013/markvault-plugins`
 
 - **Claude**: Customize → Plugins → Add → Add marketplace → Add from a repository → paste URL and choose **Use “…”** → Sync → Discover → click Add on Markvault.
