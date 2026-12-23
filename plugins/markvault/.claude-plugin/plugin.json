@@ -1,6 +1,6 @@
 {
   "name": "markvault",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "description": "Search your MarkVault X bookmark archive and write charts to its Overview page.",
   "author": {
     "name": "MarkVault"
